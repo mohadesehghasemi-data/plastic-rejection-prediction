@@ -119,8 +119,30 @@ MAE is reported in percentage points of rejection rate.
 
 ### Final Test Results
 
-Final numerical results will be added after verifying the completed test evaluation.
+### Final Test Results
 
+The following results were obtained on the chronological test set.
+
+| Model | MAE (percentage points) | MSE | RMSE | R2 |
+|---|---:|---:|---:|---:|
+| Baseline | 0.6894 | 0.6359 | 0.7974 | -0.0003 |
+| Random Forest | 0.6907 | 0.6461 | 0.8038 | -0.0164 |
+
+### Results Interpretation
+
+Random Forest did not outperform the Baseline model
+on the test dataset.
+
+Its MAE was slightly higher than the Baseline MAE,
+indicating no measurable improvement in prediction
+accuracy in this implementation.
+
+Both models produced negative R-squared values,
+suggesting limited predictive performance on the
+chronological test dataset.
+
+Further feature investigation and error analysis
+are needed to identify potential improvements.
 | Model | MAE |
 |---|---|
 | Baseline | To be completed |
